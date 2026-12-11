@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+echo Starting LeafMedic Backend (FastAPI + MobileNetV2) on http://127.0.0.1:8000 ...
+start "LeafMedic Backend" "%~dp0backend\.venv\Scripts\python.exe" -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000
+echo Starting LeafMedic Frontend (React + Vite) on http://localhost:5173 ...
+npm run dev
