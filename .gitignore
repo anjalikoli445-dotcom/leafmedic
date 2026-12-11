@@ -11,6 +11,14 @@ node_modules
 dist
 dist-ssr
 *.local
+.venv
+backend/.venv
+__pycache__/
+*.pyc
+dataset/raw/
+dataset/prepared/train/
+dataset/prepared/val/
+dataset/prepared/test/
 
 # Editor directories and files
 .vscode/*

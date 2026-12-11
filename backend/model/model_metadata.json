@@ -1,0 +1,506 @@
+{
+  "architecture": "MobileNetV2 (ImageNet pretrained + fine-tuned)",
+  "num_classes": 15,
+  "class_names": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___healthy",
+    "Corn___Common_rust",
+    "Corn___Northern_Leaf_Blight",
+    "Corn___healthy",
+    "Grape___Black_rot",
+    "Grape___Esca_(Black_Measles)",
+    "Grape___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "crop_to_classes": {
+    "Apple": [
+      "Apple___Apple_scab",
+      "Apple___Black_rot",
+      "Apple___healthy"
+    ],
+    "Corn (Maize)": [
+      "Corn___Common_rust",
+      "Corn___Northern_Leaf_Blight",
+      "Corn___healthy"
+    ],
+    "Grape": [
+      "Grape___Black_rot",
+      "Grape___Esca_(Black_Measles)",
+      "Grape___healthy"
+    ],
+    "Potato": [
+      "Potato___Early_blight",
+      "Potato___Late_blight",
+      "Potato___healthy"
+    ],
+    "Tomato": [
+      "Tomato___Early_blight",
+      "Tomato___Late_blight",
+      "Tomato___healthy"
+    ]
+  },
+  "image_size": 224,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "dataset_splits": {
+    "train": 375,
+    "val": 75,
+    "test": 75
+  },
+  "training_epochs": 10,
+  "training_seconds": 158.89,
+  "best_val_accuracy": 0.9333,
+  "test_loss": 0.5869,
+  "test_accuracy": 0.9333,
+  "macro_f1": 0.9276,
+  "weighted_f1": 0.9276,
+  "classification_report": {
+    "Apple___Apple_scab": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Apple___Black_rot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Apple___healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Corn___Common_rust": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Corn___healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Grape___Black_rot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Grape___healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Potato___Early_blight": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5
+    },
+    "Potato___Late_blight": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 5
+    },
+    "Potato___healthy": {
+      "precision": 0.7143,
+      "recall": 1.0,
+      "f1-score": 0.8333,
+      "support": 5
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.8333,
+      "recall": 1.0,
+      "f1-score": 0.9091,
+      "support": 5
+    },
+    "Tomato___Late_blight": {
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1-score": 0.5714,
+      "support": 5
+    },
+    "Tomato___healthy": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 5
+    },
+    "macro avg": {
+      "precision": 0.9432,
+      "recall": 0.9333,
+      "f1-score": 0.9276,
+      "support": 75
+    },
+    "weighted avg": {
+      "precision": 0.9432,
+      "recall": 0.9333,
+      "f1-score": 0.9276,
+      "support": 75
+    }
+  },
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      4
+    ]
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.4414,
+      "train_acc": 0.3653,
+      "val_loss": 1.9012,
+      "val_acc": 0.72
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.6765,
+      "train_acc": 0.768,
+      "val_loss": 1.1477,
+      "val_acc": 0.7067
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0732,
+      "train_acc": 0.856,
+      "val_loss": 0.7725,
+      "val_acc": 0.8933
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8227,
+      "train_acc": 0.888,
+      "val_loss": 0.6549,
+      "val_acc": 0.9333
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6537,
+      "train_acc": 0.9253,
+      "val_loss": 0.6086,
+      "val_acc": 0.92
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5722,
+      "train_acc": 0.9493,
+      "val_loss": 0.5665,
+      "val_acc": 0.9333
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.582,
+      "train_acc": 0.9307,
+      "val_loss": 0.562,
+      "val_acc": 0.92
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.5284,
+      "train_acc": 0.9547,
+      "val_loss": 0.5532,
+      "val_acc": 0.92
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.5485,
+      "train_acc": 0.96,
+      "val_loss": 0.5456,
+      "val_acc": 0.92
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5335,
+      "train_acc": 0.9733,
+      "val_loss": 0.5493,
+      "val_acc": 0.92
+    }
+  ]
+}

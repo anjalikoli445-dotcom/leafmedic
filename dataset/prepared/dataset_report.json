@@ -1,0 +1,103 @@
+{
+  "total_valid_images": 525,
+  "splits": {
+    "train": 375,
+    "val": 75,
+    "test": 75
+  },
+  "num_classes_with_data": 15,
+  "rejections": {},
+  "unmapped_folders": [],
+  "per_class_counts": {
+    "Apple___Apple_scab": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Apple___Black_rot": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Apple___healthy": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Corn___Common_rust": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Corn___healthy": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Grape___Black_rot": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Grape___healthy": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Potato___Early_blight": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Potato___Late_blight": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Potato___healthy": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Tomato___Early_blight": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Tomato___Late_blight": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    },
+    "Tomato___healthy": {
+      "train": 25,
+      "val": 5,
+      "test": 5,
+      "total": 35
+    }
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "Apple___Apple_scab": {
+    "class_id": "Apple___Apple_scab",
+    "aliases": ["Apple___Apple_scab", "Apple_scab", "apple_apple_scab"],
+    "crop": "Apple",
+    "disease": "Apple Scab",
+    "is_healthy": false,
+    "pathogen": "Venturia inaequalis (Fungus)",
+    "severity": "Moderate to High",
+    "summary": "Apple scab is a widespread fungal disease favored by cool, wet spring weather. It causes olive-green to dark velvety lesions on leaves and fruits, leading to premature defoliation if unmanaged.",
+    "symptoms": [
+      "Olive-green to dark brown circular spots with feathery margins on upper and lower leaf surfaces",
+      "Velvety dark spores visible on young lesions during humid weather",
+      "Leaves turn yellow, curl, and drop prematurely in severe infections",
+      "Corky, cracked dark scabs may appear on developing fruit"
+    ],
+    "immediate_actions": [
+      "Prune out heavily infected shoots and improve airflow inside the tree canopy",
+      "Collect and destroy fallen infected leaves from the orchard floor",
+      "Avoid overhead sprinkler irrigation that wets foliage for prolonged periods",
+      "Apply a protective fungicide before forecasted rain events if active lesions are spreading"
+    ],
+    "prevention": [
+      "Rake and compost or shred fallen leaves in autumn to eliminate overwintering spores",
+      "Plant scab-resistant apple cultivars when establishing new blocks",
+      "Maintain an open-center or central-leader pruning structure for rapid leaf drying",
+      "Apply urea or biological leaf-litter decomposers after leaf fall to reduce inoculum"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Wettable sulfur or lime-sulfur sprays at early green-tip stages (avoid applying in temperatures above 29 C)",
+        "Copper-based protective sprays prior to bud break",
+        "Potassium bicarbonate foliar spray to suppress surface fungal growth"
+      ],
+      "chemical": [
+        "Protectant fungicides such as captan or mancozeb applied on a 7-10 day schedule during wet periods",
+        "Systemic FRAC 3 or FRAC 11 fungicides rotated to prevent pathogen resistance (consult local label rates)"
+      ]
+    },
+    "irrigation_advice": "Use drip or under-tree micro-sprinkler irrigation early in the morning so foliage stays dry.",
+    "fertilizer_advice": "Avoid excessive nitrogen fertilization, which produces tender, susceptible new shoots; maintain balanced potassium and calcium."
+  },
+  "Apple___Black_rot": {
+    "class_id": "Apple___Black_rot",
+    "aliases": ["Apple___Black_rot", "Apple_black_rot", "apple_black_rot"],
+    "crop": "Apple",
+    "disease": "Black Rot (Frogeye Leaf Spot)",
+    "is_healthy": false,
+    "pathogen": "Botryosphaeria obtusa (Fungus)",
+    "severity": "Moderate",
+    "summary": "Black rot affects apple leaves (causing frogeye leaf spot), fruit, and woody branches. The fungus overwinters in mummified fruit and dead bark cankers.",
+    "symptoms": [
+      "Circular purple flecks that expand into tan-centered spots with distinct purple borders ('frogeye' pattern)",
+      "Concentric dark rings may develop inside older leaf lesions",
+      "Severely spotted leaves turn yellow and drop early",
+      "Reddish-brown sunken cankers on limbs or firm dark rot on fruit"
+    ],
+    "immediate_actions": [
+      "Prune dead wood, branch cankers, and fire-blight-killed twigs at least 15 cm below visible margins",
+      "Remove and destroy mummified fruits hanging in the canopy or lying on the ground",
+      "Disinfect pruning shears with 70% isopropyl alcohol or 10% bleach solution between cuts",
+      "Monitor surrounding trees for expanding frogeye lesions"
+    ],
+    "prevention": [
+      "Maintain good orchard sanitation by removing prunings and brush piles near the orchard",
+      "Protect trees from mechanical injury, sunscald, and insect borers that create entry wounds",
+      "Keep trees healthy with balanced nutrition and adequate water during drought stress",
+      "Follow a protective spring-to-summer spray program in orchards with a history of canker"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Strict pruning sanitation combined with dormant copper sprays",
+        "Sulfur-based protectants during early post-bloom wet periods"
+      ],
+      "chemical": [
+        "Captan or thiophanate-methyl / strobilurin fungicides per local extension guidelines",
+        "Rotate fungicide modes of action and observe pre-harvest intervals"
+      ]
+    },
+    "irrigation_advice": "Deliver consistent root-zone moisture during dry spells to reduce tree stress and bark cracking.",
+    "fertilizer_advice": "Ensure adequate potassium and boron; avoid late-season nitrogen that delays wood hardening before winter."
+  },
+  "Apple___healthy": {
+    "class_id": "Apple___healthy",
+    "aliases": ["Apple___healthy", "Apple_healthy", "apple_healthy"],
+    "crop": "Apple",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "pathogen": "None detected",
+    "severity": "None (Healthy)",
+    "summary": "The inspected apple leaf shows uniform green coloration and intact tissue without characteristic fungal or bacterial lesions.",
+    "symptoms": [
+      "Uniform deep green leaf blade with intact serrated margins",
+      "No olive-green scab patches, frogeye rings, or necrotic blotches",
+      "Normal leaf turgor and healthy venation"
+    ],
+    "immediate_actions": [
+      "Continue routine weekly scouting of lower and inner canopy leaves",
+      "Inspect fruit clusters and new shoots after prolonged rain",
+      "Keep the orchard floor mowed and free of fallen debris"
+    ],
+    "prevention": [
+      "Prune annually during dormancy to maintain light penetration and air circulation",
+      "Apply balanced orchard nutrition based on soil and foliar tissue tests",
+      "Sanitize pruning tools between blocks"
+    ],
+    "treatment_options": {
+      "organic": [
+        "No treatment needed; maintain compost mulch around the drip line without touching the trunk"
+      ],
+      "chemical": [
+        "No curative chemical spray required"
+      ]
+    },
+    "irrigation_advice": "Water deeply every 7-10 days during dry fruit-sizing periods; avoid wetting the canopy.",
+    "fertilizer_advice": "Apply balanced NPK in early spring plus calcium foliar support during fruit development if needed."
+  },
+  "Corn___Common_rust": {
+    "class_id": "Corn___Common_rust",
+    "aliases": ["Corn_(maize)___Common_rust_", "Corn___Common_rust", "Corn_common_rust", "corn_common_rust"],
+    "crop": "Corn (Maize)",
+    "disease": "Common Rust",
+    "is_healthy": false,
+    "pathogen": "Puccinia sorghi (Fungus)",
+    "severity": "Low to Moderate",
+    "summary": "Common rust produces cinnamon-brown pustules on both upper and lower corn leaf surfaces during cool, humid conditions (16-23 C).",
+    "symptoms": [
+      "Small oval to elongated cinnamon-brown raised pustules scattered on both leaf surfaces",
+      "Pustules rupture the leaf epidermis and release powdery rusty-brown spores",
+      "Surrounded by faint yellow halos that coalesce under heavy infection",
+      "Pustules turn dark brown to black late in the season as teliospores form"
+    ],
+    "immediate_actions": [
+      "Check whether infection appears on upper leaves above the ear leaf before silking",
+      "Evaluate hybrid susceptibility; tolerant field corn hybrids often require no spray if infection is late",
+      "For high-value sweet corn or early severe outbreaks, consult an agronomist before tasseling",
+      "Avoid unnecessary field entry when foliage is wet to slow spore spread"
+    ],
+    "prevention": [
+      "Select corn hybrids with strong genetic resistance to Puccinia sorghi",
+      "Plant within recommended regional planting windows to avoid late cool-humid exposure",
+      "Control volunteer corn plants that can bridge rust inoculum",
+      "Scout fields weekly from V6 through R3 growth stages"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Copper octanoate or sulfur sprays on small sweet-corn plots when pustules first appear",
+        "Bacillus-based biofungicides as preventive foliar protection"
+      ],
+      "chemical": [
+        "Triazole or strobilurin foliar fungicides if threshold (>5% leaf area on ear leaf before silking) is reached",
+        "Follow label pre-harvest intervals strictly for sweet corn"
+      ]
+    },
+    "irrigation_advice": "Irrigate early in the day so dew and irrigation water evaporate quickly from the whorl and leaf surfaces.",
+    "fertilizer_advice": "Maintain balanced nitrogen and potassium; potassium deficiency worsens foliar disease susceptibility."
+  },
+  "Corn___Northern_Leaf_Blight": {
+    "class_id": "Corn___Northern_Leaf_Blight",
+    "aliases": ["Corn_(maize)___Northern_Leaf_Blight", "Corn___Northern_Leaf_Blight", "Corn_northern_leaf_blight"],
+    "crop": "Corn (Maize)",
+    "disease": "Northern Corn Leaf Blight",
+    "is_healthy": false,
+    "pathogen": "Exserohilum turcicum (Fungus)",
+    "severity": "Moderate to High",
+    "summary": "Northern corn leaf blight creates large cigar-shaped gray-green lesions that reduce photosynthetic leaf area and can cause significant yield loss if upper leaves blight during grain fill.",
+    "symptoms": [
+      "Long, elliptical, cigar-shaped lesions (2.5 to 15 cm long) parallel to leaf veins",
+      "Lesions start dull gray-green and turn tan or pale brown as tissue dies",
+      "Dark olive-gray spore masses may appear on lesions during humid weather",
+      "Lower leaves are infected first and the disease progresses upward"
+    ],
+    "immediate_actions": [
+      "Assess percentage of ear leaf and upper-canopy area affected between VT and R2 stages",
+      "Prioritize scouting in continuous-corn or minimum-tillage fields",
+      "If lesions reach the ear leaf before pollination on susceptible hybrids, consider fungicide intervention",
+      "Plan early harvest if stalk integrity weakens late in the season"
+    ],
+    "prevention": [
+      "Plant hybrids with both polygenic and Ht-gene resistance",
+      "Rotate corn with non-host crops such as soybean, pulses, or small grains for 1-2 years",
+      "Incorporate or manage heavy corn residue where erosion control allows",
+      "Avoid excessive plant density that traps leaf wetness"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Crop rotation and residue decomposition remain the primary organic controls",
+        "Preventive copper or Bacillus subtilis sprays in small-scale sweet corn"
+      ],
+      "chemical": [
+        "Strobilurin + triazole fungicide mixtures applied at VT/R1 when disease pressure threatens the ear leaf",
+        "Always rotate FRAC groups across seasons"
+      ]
+    },
+    "irrigation_advice": "Schedule irrigation to avoid prolonged overnight leaf wetness; reduce frequency after physiological maturity.",
+    "fertilizer_advice": "Ensure adequate nitrogen and potassium to support stalk strength and prevent secondary stalk rots."
+  },
+  "Corn___healthy": {
+    "class_id": "Corn___healthy",
+    "aliases": ["Corn_(maize)___healthy", "Corn___healthy", "Corn_healthy", "corn_healthy"],
+    "crop": "Corn (Maize)",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "pathogen": "None detected",
+    "severity": "None (Healthy)",
+    "summary": "The corn leaf appears vigorous and healthy with parallel green venation and no rust pustules or cigar-shaped blight lesions.",
+    "symptoms": [
+      "Vibrant uniform green blade with intact midrib and parallel veins",
+      "No raised cinnamon pustules or necrotic elongated lesions",
+      "No nutrient-deficiency striping or insect-feeding damage"
+    ],
+    "immediate_actions": [
+      "Continue routine scouting at vegetative (V6-V12) and reproductive (VT-R3) stages",
+      "Monitor lower canopy leaves after heavy rain or extended morning dew",
+      "Check soil moisture at root depth before scheduling irrigation"
+    ],
+    "prevention": [
+      "Maintain crop rotation with legumes or oilseeds",
+      "Keep weed competition low during the critical V2-V8 growth window",
+      "Use certified disease-resistant hybrid seed"
+    ],
+    "treatment_options": {
+      "organic": [
+        "No treatment needed; maintain soil organic matter with cover crops"
+      ],
+      "chemical": [
+        "No fungicide application required"
+      ]
+    },
+    "irrigation_advice": "Prioritize adequate moisture during tasseling, silking, and early grain fill.",
+    "fertilizer_advice": "Split-apply nitrogen according to crop growth stage (starter + side-dress at V6) based on soil tests."
+  },
+  "Grape___Black_rot": {
+    "class_id": "Grape___Black_rot",
+    "aliases": ["Grape___Black_rot", "Grape_black_rot", "grape_black_rot"],
+    "crop": "Grape",
+    "disease": "Black Rot",
+    "is_healthy": false,
+    "pathogen": "Guignardia bidwellii (Fungus)",
+    "severity": "High",
+    "summary": "Grape black rot is a destructive fungal disease in warm, humid climates that causes reddish-brown leaf spots and shrivels developing berries into hard black mummies.",
+    "symptoms": [
+      "Small circular reddish-brown spots on upper leaf surfaces that enlarge to tan centers with dark brown borders",
+      "Tiny black pinhead fruiting bodies (pycnidia) arranged in a ring inside older leaf spots",
+      "Elongated dark sunken lesions on young shoots and tendrils",
+      "Infected berries turn brown, shrivel, and become hard black mummies"
+    ],
+    "immediate_actions": [
+      "Remove infected leaves, shoots, and shriveled mummified berry clusters immediately",
+      "Perform selective leaf pulling around fruit clusters to accelerate drying",
+      "Keep weeds mowed beneath the trellis to lower canopy humidity",
+      "Apply a protective spray before upcoming rain during bloom through 4 weeks post-bloom"
+    ],
+    "prevention": [
+      "Remove all mummified berries from vines and vineyard floor during dormant pruning",
+      "Train vines on high-trellis systems with good shoot positioning for airflow",
+      "Orient rows to maximize morning sunlight exposure",
+      "Control early-season infection (2-6 weeks after bud break) when berries are most susceptible"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Strict canopy sanitation + sulfur or copper protectants (note: check cultivar sulfur sensitivity)",
+        "Potassium bicarbonate or botanical biofungicides as early-season preventives"
+      ],
+      "chemical": [
+        "Mancozeb, captan, or myclobutanil / azoxystrobin applied from pre-bloom through early veraison",
+        "Rotate active ingredients to minimize resistance"
+      ]
+    },
+    "irrigation_advice": "Use drip irrigation only; avoid overhead watering that splashes spores onto clusters.",
+    "fertilizer_advice": "Avoid excess nitrogen that creates dense, shaded canopies; maintain balanced magnesium and potassium."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "class_id": "Grape___Esca_(Black_Measles)",
+    "aliases": ["Grape___Esca_(Black_Measles)", "Grape_esca", "grape_esca"],
+    "crop": "Grape",
+    "disease": "Esca (Black Measles)",
+    "is_healthy": false,
+    "pathogen": "Phaeomoniella & Phaeoacremonium spp. (Wood-decay fungal complex)",
+    "severity": "Moderate to High",
+    "summary": "Esca is a chronic grapevine trunk disease complex that causes distinctive 'tiger-stripe' interveinal leaf necrosis and spotting on berries.",
+    "symptoms": [
+      "Interveinal yellowing (white cultivars) or reddish-purple discoloration (red cultivars) creating a tiger-stripe pattern",
+      "Necrotic brown margins between green main leaf veins",
+      "Small dark purple to black speckles on berry skins ('measles')",
+      "Sudden wilting or apoplexy of shoots during hot summer weather"
+    ],
+    "immediate_actions": [
+      "Mark symptomatic vines during summer so they can be pruned separately in winter",
+      "Do not cut into symptomatic vines with unsterilized tools shared with healthy vines",
+      "Ensure adequate water during heat waves to prevent sudden vine collapse",
+      "Remove dead cordons or severely declined trunks below the necrotic wood margin"
+    ],
+    "prevention": [
+      "Make pruning cuts during dry weather and avoid large pruning wounds when possible",
+      "Protect fresh pruning wounds immediately with Trichoderma-based biocontrol pastes or wound sealants",
+      "Disinfect pruning tools regularly between vines",
+      "Use clean, certified nursery planting stock free of trunk pathogens"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Trichoderma atroviride or T. harzianum wound-protection applications after pruning",
+        "Remedial trunk renewal (training a healthy sucker from below the infected zone)"
+      ],
+      "chemical": [
+        "Foliar sprays are ineffective against established wood fungi; focus on wound protectants registered locally",
+        "Consult a viticulture specialist for trunk-surgery or renewal protocols"
+      ]
+    },
+    "irrigation_advice": "Avoid drought stress in summer, which triggers acute apoplexy symptoms in infected vines.",
+    "fertilizer_advice": "Support balanced vine vigor; avoid forcing excessive spur-wood growth."
+  },
+  "Grape___healthy": {
+    "class_id": "Grape___healthy",
+    "aliases": ["Grape___healthy", "Grape_healthy", "grape_healthy"],
+    "crop": "Grape",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "pathogen": "None detected",
+    "severity": "None (Healthy)",
+    "summary": "The grape leaf is healthy, showing clean green palmate lobes without tiger-stripe chlorosis or pycnidia-bearing black rot lesions.",
+    "symptoms": [
+      "Uniform green leaf lamina with crisp lobing and clean veins",
+      "Absence of reddish-brown circular spots or interveinal striping",
+      "Healthy petiole attachment and normal leaf expansion"
+    ],
+    "immediate_actions": [
+      "Continue canopy management such as shoot thinning and lateral removal",
+      "Scout weekly during humid weather from bud break to veraison",
+      "Inspect berry clusters for early blemishes"
+    ],
+    "prevention": [
+      "Maintain balanced trellis airflow and sun exposure",
+      "Sanitize shears during winter pruning and protect large cuts",
+      "Keep vineyard floor free of mummified clusters"
+    ],
+    "treatment_options": {
+      "organic": [
+        "No treatment needed; maintain cover crops between vine rows"
+      ],
+      "chemical": [
+        "No chemical spray required"
+      ]
+    },
+    "irrigation_advice": "Use regulated deficit drip irrigation after fruit set to promote balanced canopy and berry quality.",
+    "fertilizer_advice": "Apply micronutrients (zinc, boron) only if petiole analysis indicates deficiency before bloom."
+  },
+  "Potato___Early_blight": {
+    "class_id": "Potato___Early_blight",
+    "aliases": ["Potato___Early_blight", "Potato_early_blight", "potato_early_blight"],
+    "crop": "Potato",
+    "disease": "Early Blight",
+    "is_healthy": false,
+    "pathogen": "Alternaria solani (Fungus)",
+    "severity": "Moderate",
+    "summary": "Potato early blight commonly affects older lower foliage first, forming characteristic dark brown concentric 'target-board' rings, especially on nutrient-stressed plants.",
+    "symptoms": [
+      "Dark brown to black circular lesions with concentric target-like rings",
+      "Yellow chlorotic halo surrounding expanding leaf spots",
+      "Lower, older leaves are infected first and dry out prematurely",
+      "Angular lesions bounded by major leaf veins"
+    ],
+    "immediate_actions": [
+      "Remove and dispose of heavily infected lower leaves away from the field",
+      "Check soil moisture and nitrogen status, as stressed plants succumb faster",
+      "Switch to morning furrow or drip irrigation to avoid prolonged night leaf wetness",
+      "Apply protective fungicide coverage if disease begins moving up the middle canopy"
+    ],
+    "prevention": [
+      "Rotate potatoes out of solanaceous crops (tomato, pepper, eggplant) for at least 3 years",
+      "Use certified disease-free seed tubers and destroy volunteer potato plants",
+      "Maintain steady nitrogen and phosphorus fertility throughout tuber bulking",
+      "Hill soil properly to protect developing tubers from spore wash-down"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Copper hydroxide or Bacillus subtilis preventive sprays at 7-10 day intervals",
+        "Neem-oil / potassium bicarbonate formulations for mild early infections"
+      ],
+      "chemical": [
+        "Chlorothalonil, mancozeb, or azoxystrobin/boscalid rotated by FRAC code",
+        "Adhere strictly to label pre-harvest intervals before vine kill"
+      ]
+    },
+    "irrigation_advice": "Irrigate consistently in the early morning; avoid overhead watering in the late afternoon or evening.",
+    "fertilizer_advice": "Avoid nitrogen starvation mid-season, which accelerates early blight spread; maintain adequate potassium."
+  },
+  "Potato___Late_blight": {
+    "class_id": "Potato___Late_blight",
+    "aliases": ["Potato___Late_blight", "Potato_late_blight", "potato_late_blight"],
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "is_healthy": false,
+    "pathogen": "Phytophthora infestans (Oomycete)",
+    "severity": "Critical / High",
+    "summary": "Potato late blight is an aggressive, fast-spreading oomycete disease favored by cool, wet weather that can destroy entire fields within days and rot tubers in storage.",
+    "symptoms": [
+      "Irregular water-soaked pale green to dark brown/black blotches on leaf tips and margins",
+      "Pale green or yellowish border separating diseased and healthy tissue",
+      "White cottony/downy sporulation ring on the underside of leaves in humid mornings",
+      "Rapid blackening of stems and foul odor in severely blighted patches"
+    ],
+    "immediate_actions": [
+      "Act immediately: isolate and destroy small initial infection hotspots (bag or bury infected foliage; do not compost)",
+      "Stop overhead irrigation at once",
+      "Apply an oomycete-specific protectant/systemic fungicide across neighboring healthy rows if conditions remain cool and wet",
+      "Wait 2-3 weeks after vine kill before harvesting tubers so spores die and do not infect tubers"
+    ],
+    "prevention": [
+      "Plant certified blight-free seed tubers and destroy cull piles before spring",
+      "Choose late-blight-tolerant potato varieties suited to your region",
+      "Maintain wide row spacing and good field drainage",
+      "Monitor local late-blight weather alerts (Smith/Blitecast indices)"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Copper-based protectants applied strictly BEFORE infection under high-risk weather forecasts",
+        "Immediate removal of infected plants to slow airborne sporangia"
+      ],
+      "chemical": [
+        "Oomycete-targeted fungicides (e.g., cymoxanil, fluopicolide, mandipropamid, or mancozeb mixtures)",
+        "Note: standard triazole fungicides do NOT control oomycetes like Phytophthora"
+      ]
+    },
+    "irrigation_advice": "Eliminate overhead watering during cool, overcast, or humid weather; irrigate only at root level.",
+    "fertilizer_advice": "Avoid lush, over-fertilized foliage canopies that trap humidity; keep potassium balanced for tissue resilience."
+  },
+  "Potato___healthy": {
+    "class_id": "Potato___healthy",
+    "aliases": ["Potato___healthy", "Potato_healthy", "potato_healthy"],
+    "crop": "Potato",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "pathogen": "None detected",
+    "severity": "None (Healthy)",
+    "summary": "The potato leaf shows healthy dark green compound leaflets without concentric early-blight rings or water-soaked late-blight lesions.",
+    "symptoms": [
+      "Healthy compound leaflets with uniform green tone and crisp texture",
+      "No water-soaked marginal blotches or white underside mold",
+      "No concentric necrotic spots or yellowing halos"
+    ],
+    "immediate_actions": [
+      "Continue inspecting lower leaves and leaf undersides every 3-5 days during cool wet weather",
+      "Maintain weed-free ridges and good soil hilling around stems",
+      "Track regional humidity and rainfall alerts"
+    ],
+    "prevention": [
+      "Follow a 3-year crop rotation away from solanaceous crops",
+      "Use certified seed tubers only",
+      "Keep field borders free of volunteer solanaceous weeds"
+    ],
+    "treatment_options": {
+      "organic": [
+        "No treatment needed; mulch furrows lightly to conserve moisture and prevent soil splash"
+      ],
+      "chemical": [
+        "No chemical spray required"
+      ]
+    },
+    "irrigation_advice": "Maintain even soil moisture during tuber initiation and bulking without waterlogging.",
+    "fertilizer_advice": "Provide balanced N-P-K at planting with potassium sulfate support during tuber bulking."
+  },
+  "Tomato___Early_blight": {
+    "class_id": "Tomato___Early_blight",
+    "aliases": ["Tomato___Early_blight", "Tomato_Early_blight", "tomato_early_blight"],
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "is_healthy": false,
+    "pathogen": "Alternaria solani (Fungus)",
+    "severity": "Moderate to High",
+    "summary": "Tomato early blight starts on older lower leaves with dark concentric target spots and yellow halos, causing progressive defoliation and sunscald on exposed fruit.",
+    "symptoms": [
+      "Dark brown circular spots with distinct concentric rings ('bull's-eye' pattern) on older leaves",
+      "Bright yellow halo surrounding lesions as leaf tissue senesces",
+      "Lesions start near the soil line and gradually climb up the plant",
+      "Dark sunken lesions may also appear near the stem calyx of fruit"
+    ],
+    "immediate_actions": [
+      "Prune off infected lower leaves up to 25-30 cm above the soil and discard away from the garden/field",
+      "Apply organic straw or plastic mulch to block soil splash onto lower foliage",
+      "Stake or trellis plants to lift foliage off damp soil",
+      "Water strictly at the base of plants in the morning"
+    ],
+    "prevention": [
+      "Rotate tomatoes away from potatoes, peppers, and eggplants for 3 years",
+      "Space plants 45-60 cm apart to ensure fast drying after dew or rain",
+      "Remove all crop debris at the end of the season",
+      "Choose early-blight-tolerant tomato varieties"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Copper fungicide or Bacillus amyloliquefaciens / B. subtilis sprays starting when first lower spots appear",
+        "Neem oil or sulfur-based protectants in early morning or late afternoon"
+      ],
+      "chemical": [
+        "Chlorothalonil, mancozeb, or azoxystrobin/difenoconazole on a 7-10 day protective schedule",
+        "Observe pre-harvest intervals before picking ripe fruit"
+      ]
+    },
+    "irrigation_advice": "Use drip irrigation or basal watering; never splash water from soil onto lower leaves.",
+    "fertilizer_advice": "Avoid nitrogen deficiency during heavy fruit set, and maintain calcium and potassium for plant vigor."
+  },
+  "Tomato___Late_blight": {
+    "class_id": "Tomato___Late_blight",
+    "aliases": ["Tomato___Late_blight", "Tomato_Late_blight", "tomato_late_blight"],
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "is_healthy": false,
+    "pathogen": "Phytophthora infestans (Oomycete)",
+    "severity": "Critical / High",
+    "summary": "Tomato late blight is a devastating oomycete disease that spreads rapidly in cool, wet, or foggy weather, destroying leaves, stems, and green or ripe fruit.",
+    "symptoms": [
+      "Large, irregular water-soaked greenish-gray to dark brown blotches on leaves",
+      "Delicate white downy mold ring on the underside of leaves at lesion edges",
+      "Dark brown to black greasy lesions on stems and petioles",
+      "Firm, dark, greasy sunken patches on green and ripening tomato fruits"
+    ],
+    "immediate_actions": [
+      "Immediately remove and bag severely infected plants (do not compost or leave in the field)",
+      "Inspect nearby tomato and potato plants carefully on the same day",
+      "Discontinue overhead watering and improve greenhouse/tunnel ventilation",
+      "Apply an oomycete-targeted protectant immediately to remaining healthy plants if cool wet weather persists"
+    ],
+    "prevention": [
+      "Grow late-blight-resistant tomato cultivars (e.g., Ph-2 / Ph-3 resistance genes)",
+      "Avoid planting tomatoes next to potatoes or in low-lying foggy pockets",
+      "Use protected cultivation or rain shelters in high-rainfall seasons",
+      "Start with clean transplants and destroy overwintered volunteers"
+    ],
+    "treatment_options": {
+      "organic": [
+        "Fixed copper protectants applied preventively ahead of wet fronts (less effective once epidemic starts)",
+        "Strict roguing of initial infected leaves/plants"
+      ],
+      "chemical": [
+        "Specific anti-oomycete fungicides (mandipropamid, dimethomorph, cymoxanil, or chlorothalonil/mancozeb protectants)",
+        "Follow label safety and harvest waiting periods carefully"
+      ]
+    },
+    "irrigation_advice": "Water strictly at soil level in the morning; maximize airflow around stakes and tunnels.",
+    "fertilizer_advice": "Keep fertility balanced without excessive lush vegetative growth that slows leaf drying."
+  },
+  "Tomato___healthy": {
+    "class_id": "Tomato___healthy",
+    "aliases": ["Tomato___healthy", "Tomato_healthy", "tomato_healthy"],
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "pathogen": "None detected",
+    "severity": "None (Healthy)",
+    "summary": "The tomato leaf is healthy, displaying rich green serrated leaflets with no concentric early-blight rings or water-soaked late-blight blotches.",
+    "symptoms": [
+      "Deep green compound leaf with normal leaflet curl and healthy pubescence",
+      "Absence of brown target spots, yellow halos, or greasy water-soaked lesions",
+      "No underside white sporulation or bacterial speckling"
+    ],
+    "immediate_actions": [
+      "Prune suckers and bottom leaves touching the soil as plants grow",
+      "Maintain straw mulch around the base to prevent soil splash",
+      "Inspect undersides of lower leaves twice weekly"
+    ],
+    "prevention": [
+      "Keep consistent drip watering schedules to also prevent blossom-end rot",
+      "Rotate planting beds every 2-3 years",
+      "Support vines cleanly on stakes or cages"
+    ],
+    "treatment_options": {
+      "organic": [
+        "No treatment needed; apply compost tea or seaweed extract only as general growth support if desired"
+      ],
+      "chemical": [
+        "No chemical spray required"
+      ]
+    },
+    "irrigation_advice": "Provide deep, consistent drip irrigation every 2-3 days depending on heat; avoid erratic wet-dry cycles.",
+    "fertilizer_advice": "Switch from balanced N-P-K at transplanting to higher potassium and calcium once flowering and fruiting start."
+  }
+}
